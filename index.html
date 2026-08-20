@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Faz o site funcionar corretamente em celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfólio - Otavio Costa</title>
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal -->
+    <header>
+        <div class="container cabecalho">
+            <h1>Otavio Costa</h1>
+
+            <!-- Menu de navegação -->
+            <nav>
+                <a href="#sobre">Sobre mim</a>
+                <a href="#formacao">Formação</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <!-- Interação adicional com JavaScript -->
+            <button id="botao-tema" type="button">
+                Tema escuro
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================
+             SEÇÃO SOBRE MIM
+        ========================== -->
+        <section id="sobre">
+            <div class="container">
+
+                <h2>Sobre mim</h2>
+
+                <div class="sobre-conteudo">
+
+                    <img
+                        src="img/foto-perfil.jpg"
+                        alt="Foto de Otavio Costa"
+                        class="foto-perfil"
+                    >
+
+                    <div>
+                        <p>
+                            Olá! Meu nome é Otavio Costa. Tenho 28 anos.
+                            Atualmente sou estudante de Análise e Desenvolvimento de Sistemas (ADS).
+                            Moro em Carmo do Rio Claro, Minas Gerais, Brasil.
+                        </p>
+
+                        <p>
+                            Tenho interesse por tecnologia, design,
+                            programação e desenvolvimento web.
+                        </p>
+
+                        <p>
+                            Nos meus momentos livres gosto de
+                            estudar tecnologia, assistir filmes, jogar,
+                            ouvir músicas e ir na academia.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             SEÇÃO FORMAÇÃO
+        ========================== -->
+        <section id="formacao" class="fundo-alternativo">
+            <div class="container">
+
+                <h2>Formação</h2>
+
+                <div class="card">
+                    <h3>Ensino Superior</h3>
+
+                    <p>
+                        Curso: Análise e Desenvolvimento de Sistemas (ADS)
+                    </p>
+
+                    <p>
+                        Instituição: UNINTER
+                    </p>
+
+                    <p>
+                        Situação: Cursando
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Cursos</h3>
+
+                    <p>
+                        Curso Completo de Design de Interface - UDEMY
+                        Introdução à Análise de Dados - BRADESCO
+                        Shipping Products using Lovable - LOVABLE
+                        Tecnologia Assistiva e Inclusão - UEMG
+                        Health Systems Innovation Lab Hackathon - HARVARD
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Idiomas</h3>
+
+                    <p>
+                        Português: Nativo
+                    </p>
+
+                    <p>
+                        Inglês: Avançado
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =========================
+             SEÇÃO PORTFÓLIO
+        ========================== -->
+        <section id="portfolio">
+            <div class="container">
+
+                <h2>Portfólio</h2>
+
+                <p>
+                    Alguns trabalhos e projetos que desenvolvi:
+                </p>
+
+                <div class="projetos">
+
+                    <article class="card-projeto">
+
+                        <h3>POKEDEX</h3>
+
+                        <p>
+                            Pokédex interativa desenvolvida com base no projeto do canal ManualDoDev,
+                            consumindo dados em tempo real da API pública PokéAPI. A aplicação permite
+                            buscar e visualizar diferentes Pokémon em formato de GIF.
+
+                        </p>
+
+                        <a
+                            href="https://github.com/otavioaugm/Pokedex"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver projeto
+                        </a>
+
+                    </article>
+
+
+                    <article class="card-projeto">
+
+                        <h3>COMUNICAR</h3>
+
+                        <p>
+                            Plataforma de comunicação aumentativa e alternativa,
+                            voltada para pessoas com deficiência de fala.
+                        </p>
+
+                        <a
+                            href="https://comunicarfacil.com.br/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver projeto
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =========================
+             SEÇÃO CONTATO
+        ========================== -->
+        <section id="contato" class="fundo-alternativo">
+            <div class="container">
+
+                <h2>Contato</h2>
+
+                <p>
+                    Entre em contato comigo pelo formulário abaixo.
+                </p>
+
+                <!-- novalidate permite controlar a validação pelo JavaScript -->
+                <form id="form-contato" novalidate>
+
+                    <label for="nome">
+                        Nome
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                    >
+
+
+                    <label for="email">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemplo@email.com"
+                    >
+
+
+                    <label for="mensagem">
+                        Mensagem
+                    </label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="6"
+                        placeholder="Digite sua mensagem"
+                    ></textarea>
+
+
+                    <button type="submit">
+                        Enviar mensagem
+                    </button>
+
+                    <!-- Mensagem controlada pelo JavaScript -->
+                    <p id="status-formulario"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Rodapé -->
+    <footer>
+        <p>
+            © 2026 Otavio Costa - Portfólio pessoal
+        </p>
+    </footer>
+
+
+    <!-- Arquivo JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
